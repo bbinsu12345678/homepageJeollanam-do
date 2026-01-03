@@ -8,7 +8,12 @@
       "Bash(git reset:*)",
       "Bash(git rm:*)",
       "Bash(git add:*)",
-      "Bash(git init:*)"
+      "Bash(git init:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(cat:*)"
     ]
   }
 }
