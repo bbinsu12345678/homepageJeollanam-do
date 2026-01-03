@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(robocopy:*)",
+      "Bash(xcopy \"../전북/banana-app\" \".\" /E /I /EXCLUDE:../전북/banana-app/node_modules /Y)",
+      "Bash(mkdir:*)",
+      "Bash(mv:*)",
+      "Bash(git reset:*)",
+      "Bash(git rm:*)",
+      "Bash(git add:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}
